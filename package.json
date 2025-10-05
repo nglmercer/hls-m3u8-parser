@@ -1,0 +1,74 @@
+{
+  "name": "hls-m3u8-parser",
+  "version": "1.0.0",
+  "description": "Advanced HLS/M3U8 playlist parser and generator with TypeScript support",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "build:types": "tsc --emitDeclarationOnly",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "test:coverage": "bun test --coverage",
+    "dev": "bun run --watch index.ts",
+    "lint": "eslint . --ext .ts,.tsx",
+    "lint:fix": "eslint . --ext .ts,.tsx --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run clean && npm run build && npm run build:types"
+  },
+  "keywords": [
+    "hls",
+    "m3u8",
+    "playlist",
+    "parser",
+    "generator",
+    "typescript",
+    "streaming",
+    "video",
+    "audio",
+    "media"
+  ],
+  "author": "HLS Parser Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "^1.2.23",
+    "@types/node": "^20.0.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "fs-extra": "^11.0.0"
+  },
+  "peerDependencies": {
+    "typescript": ">=4.0.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nglmercer/hls-m3u8-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nglmercer/hls-m3u8-parser/issues"
+  },
+  "homepage": "https://github.com/nglmercer/hls-m3u8-parser#readme"
+}
